@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+html,body{
+margin:0;
+padding:0;
+background:transparent;
+overflow:hidden;
+}
+
+#notice{
+position:absolute;
+bottom:80px;
+width:100%;
+text-align:center;
+
+font-size:48px;
+font-weight:bold;
+color:white;
+
+text-shadow:
+3px 3px 6px #000;
+
+font-family:Arial,sans-serif;
+
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div id="notice"></div>
+
+<script>
+function setNotice(text){
+document.getElementById("notice").innerHTML=text;
+document.getElementById("notice").style.display="block";
+}
+
+function clearNotice(){
+document.getElementById("notice").style.display="none";
+}
+</script>
+
+</body>
+</html>
